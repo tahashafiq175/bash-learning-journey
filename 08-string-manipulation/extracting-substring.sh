@@ -1,0 +1,5 @@
+name="Taha Shafiq"
+firstname="${name:0:4}"
+lastname="${name:5}"
+echo "${firstname}"
+echo "${lastname}"

@@ -1,0 +1,7 @@
+firstname="Taha"
+lastname="Shafiq"
+echo "$firstname $lastname"
+fullname="$firstname $lastname"
+echo "$fullname"
+firstname+="Shafiq"
+echo "$firstname"
